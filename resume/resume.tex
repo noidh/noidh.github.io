@@ -32,11 +32,11 @@
 		\begin{rSubsection}{Zoom}{Nov. 2022 - Current}{Video Processing Software  Engineer}{Singapore}
 			\item Optimized core image processing library, accelerating the resampling algorithm with AVX2 intrinsics.
 			\item Working on 3D telepresence project, reconstructing 3D human body from a multiple-views camera system.\\
-			- Conducted the system setup: camera setup,  intrinsic calibration, stereo calibration, multiple cameras synchronization.\\
+			- Conducted the system setup: camera setup,  intrinsic calibration, stereo calibration, multiple cameras synchronization, achieved a high accuracy multiple camera calibration with average RMSEs < 0.01 pixel\\
 			- Conducted the data collection: collected synthetic (1,500+ subject ids) and real (60+ person ids) datasets.\\
 			- Improved model performance: implemented a half-resolution version 30\% faster, achieved 3× speed-up by using TensorRT, improved 3D geometry by using normap consistency loss, improved occlusion case.\\
 			- Designed and implemented a Python-based demo pipeline (to be ported to C++), using PyTorch and OpenGL; accelerated  10× faster display speed by GPU tensor rendering.\\
-			- Developing a 3D eye-tracking (3DMM based method).
+			- Developing a 3D eye-tracking (3DMM based method): use MobilenetV3 as encoders backbone,  and GNM as 3DMM model, achieved a small gap of mesh-to-GT-pointcloud < 2mm with 2 input views and self-bundle-adjustment, incorporated with a camera-to-screen calibration to align with the world coordinate.
 			\item \underline{Tech Stack:} C++, Python, Pytorch, SIMD, TensorRT, Open3D, OpenCV, OpenGL, Pytorch3D, Video Processing, Deep Learning, 3D Rendering, 3D Gaussian Splatting,  Depth Estimation, 3DMM,  Model Deployment.
 
 		\end{rSubsection}
